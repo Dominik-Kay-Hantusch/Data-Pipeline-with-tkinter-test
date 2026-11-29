@@ -29,7 +29,7 @@ The application connects three modular Python scripts into a local end-to-end ET
    * Checks `staedte.csv` first to prevent duplicate city entries.
    * Scrapes the German Wikipedia page of the requested city (`requests` + `BeautifulSoup`) to extract its `latitude` and `longitude`.
    * Appends the cleaned city record to `staedte.csv` and passes the parameters to the weather script via `subprocess`.
-3. **Extract, Transform & Load – Weather Forecast (`wetter_api.py`)**
+3. **Extract, Transform & Load: Our Weather Forecast (`wetter_api.py`)**
    * Receives city name and coordinates via CLI arguments (`sys.argv`).
    * Queries the **OpenWeatherMap 5-Day / 3-Hour Forecast API** (`units=metric`, `lang=de`) using an environment-stored API key.
    * Parses the JSON response into a structured `pandas.DataFrame` (including a retrieval timestamp) and appends the 40 forecast intervals to `wetter.csv`.
