@@ -6,14 +6,14 @@
 ![OpenWeatherMap](https://img.shields.io/badge/OpenWeatherMap_API-EB6E4B?style=for-the-badge&logo=icloud&logoColor=white)
 ![Tkinter](https://img.shields.io/badge/Tkinter_GUI-FF2A85?style=for-the-badge&logo=windowsterminal&logoColor=white)
 
-<img width="416" height="278" alt="image" src="https://github.com/user-attachments/assets/c0d7041b-c046-4f7c-a5fb-51e37c8ae047" />
+<img width="416" height="278" alt="Preview" src="images/interface.png" />
 
 ---
 
 ## Interface Showcase
 
 
-<img width="1701" height="729" alt="image" src="https://github.com/user-attachments/assets/35a83659-8407-4029-8154-3c3d8e78a054" />
+<img width="1701" height="729" alt="Interface Showcase" src="images/preview.png" />
 
 ---
 
