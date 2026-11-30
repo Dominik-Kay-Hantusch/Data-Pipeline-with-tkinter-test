@@ -66,38 +66,35 @@ The application connects three modular Python scripts into a local end-to-end ET
 
 ## About the Project Structure:
 
-Just save everything in the same place, install the requirements and run the gui.
+Just save everything in the same place, create .env like below, install the requirements and run the gui.
 
 ---
 
 ### Setup & Usage
-Clone the repository
 
-Bash
-git clone [https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git)
-cd YOUR-REPO-NAME
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/Dominik-Kay-Hantusch/Data-Pipeline-with-tkinter-test.git](https://github.com/Dominik-Kay-Hantusch/Data-Pipeline-with-tkinter-test.git)
+   cd Data-Pipeline-with-tkinter-test
+   ```
 
+2. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-Install dependencies
+3. **Configure your OpenWeatherMap API key**
+   * Rename `.env.example` or create `.env`.
+   * Insert your personal [OpenWeatherMap API key](https://openweathermap.org/api):
+     ```env
+     OWM_API_KEY=your_api_key_here
+     ```
 
-Bash
-pip install -r requirements.txt
-Configure your OpenWeatherMap API key
-
-Rename .env.example to .env.
-
-Insert your personal [OpenWeatherMap API key](https://openweathermap.org/api):
-
-Code-Snippet
-OWM_API_KEY=your_api_key_here
-
-
-Launch the GUI
-
-Bash
-python tkinter_gui.py
-Enter a German city name (e.g., Berlin, Hamburg, Frankfurt am Main), press Starten (or Enter), and view the collected data via Städte öffnen and Wetter öffnen.
-
+4. **Launch the GUI**
+   ```bash
+   python tkinter_gui.py
+   ```
+   Enter a German city name (e.g., `Berlin`, `Hamburg`, `Frankfurt am Main`), press **Starten** (or `Enter`), and view the collected data via **Städte öffnen** and **Wetter öffnen**.
 Acknowledgments
 Geolocation data sourced from [Wikipedia](https://de.wikipedia.org/).
 
